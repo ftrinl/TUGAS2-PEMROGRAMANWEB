@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SITTA UT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <style>
+        body {
+            background: #eaf4ff;
+            transition: 0.3s;
+            font-family: Arial, sans-serif;
+        }
+
+        body.dark-mode {
+            background: #121212;
+            color: #fff;
+        }
+
+        .login-container {
+            width: 320px;
+            margin: 80px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #1b6dc1;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1456a0;
+        }
+
+        a {
+            font-size: 13px;
+            display: block;
+            margin-top: 10px;
+            color: #1b6dc1;
+            text-decoration: none;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #b3d4fc;
+            color: #003366;
+            font-weight: 600;
+        }
+
+        body.dark-mode .footer {
+            background-color: #1e1e1e;
+            color: #fff;
+        }
+
+        .dark-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #1b6dc1;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🌙 DARK MODE BUTTON -->
+<button class="dark-btn" onclick="toggleDarkMode()">Dark Mode</button>
+
+<main class="login-container">
+
+    <img src="img/ut.png" alt="Logo UT" width="90">
+
+    <h2>SITTA-UT</h2>
+    <p>Sistem Informasi Pemesanan Bahan Ajar</p>
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm">
+
+        <input type="email" id="email" placeholder="email@ut.ac.id" required>
+
+        <input type="password" id="password" placeholder="password" required>
+
+        <a href="#" id="forgetLink">Lupa Password?</a>
+
+        <button type="submit">LOGIN</button>
+
+    </form>
+
+    <a href="#" id="registerLink">Belum punya akun?</a>
+
+</main>
+
+<footer class="footer">
+    <p>by Fitri Nur Laili</p>
+</footer>
+
+<!-- JS -->
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
